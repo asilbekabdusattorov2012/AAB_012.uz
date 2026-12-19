@@ -1,8 +1,8 @@
 # Asl.dev — Developer Portfolio
 
 ## Sayt havolalari
-- Rasmiy (GitHub Pages): https://asilbekabdusattorov2012.github.io/asl-dev-portfolio/
-- GitHub repo: https://github.com/asilbekabdusattorov2012/asl-dev-portfolio
+- Rasmiy (GitHub Pages): https://asilbekabdusattorov2012.github.io/AAB_012_resume/
+- GitHub repo: https://github.com/asilbekabdusattorov2012/AAB_012_resume
 - Eski Surge havolasi: https://asl-dev-portfolio.surge.sh (hozir email tasdiq kutayotgani uchun pauzada)
 
 ## 1. Saytni kompyuterda ochish (eng oson)
@@ -59,13 +59,13 @@ Repo allaqachon yaratilgan va sayt yuklangan. Har o'zgarishdan keyin shu papkada
   git push
 
 1-2 daqiqadan keyin GitHub Pages sayti avtomatik yangilanadi:
-https://asilbekabdusattorov2012.github.io/asl-dev-portfolio/
+https://asilbekabdusattorov2012.github.io/AAB_012_resume/
 
 Birinchi marta sozlash (agar boshqa kompyuterda kerak bo'lsa):
   git init -b main
   git add .
   git commit -m "Portfolio sayt"
-  git remote add origin https://github.com/asilbekabdusattorov2012/asl-dev-portfolio.git
+  git remote add origin https://github.com/asilbekabdusattorov2012/AAB_012_resume.git
   git push -u origin main
 
 Git'ning asosiy buyruqlari:
@@ -78,7 +78,7 @@ Git'ning asosiy buyruqlari:
 ## 6. GitHub Pages
 Sayt GitHub Pages orqali bepul joylashgan:
 - Repo -> Settings -> Pages -> Source: Deploy from a branch -> main -> / (root)
-- Sayt manzili: https://asilbekabdusattorov2012.github.io/asl-dev-portfolio/
+- Sayt manzili: https://asilbekabdusattorov2012.github.io/AAB_012_resume/
 - `main` branchga har push qilinganda sayt o'zi qayta build bo'ladi.
 
 ## 7. Xavfsizlik
