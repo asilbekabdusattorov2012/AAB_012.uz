@@ -1,6 +1,11 @@
 # Asl.dev — Developer Portfolio
 
-## 1. Saytni ochish (eng oson)
+## Sayt havolalari
+- Rasmiy (GitHub Pages): https://asilbekabdusattorov2012.github.io/asl-dev-portfolio/
+- GitHub repo: https://github.com/asilbekabdusattorov2012/asl-dev-portfolio
+- Eski Surge havolasi: https://asl-dev-portfolio.surge.sh (hozir email tasdiq kutayotgani uchun pauzada)
+
+## 1. Saytni kompyuterda ochish (eng oson)
 Bu oddiy HTML/CSS/JS sayt. Next.js, npm, database yoki `.env` KERAK EMAS.
 
 Variant A: `index.html` faylini ikki marta bosing — brauzerda ochiladi.
@@ -13,14 +18,13 @@ keyin brauzerda: http://localhost:8080
 DIQQAT: `localhost:3000` ni ochmang — u boshqa Next.js loyihangiz (Default Project) va
 u DATABASE_URL/AUTH_SECRET xatoligini beradi. Portfolio unga aloqasi yo'q.
 
-Internetdagi havola: https://asl-dev-portfolio.surge.sh
-
 ## 2. Fayllar
 - `index.html` — sahifa tuzilishi
 - `style.css` — dizayn
 - `script.js` — yulduzlar, menyu, forma
 - `config.js` — email, GitHub, Telegram va forma sozlamalari
-- `deploy.ps1` — Surge'ga qayta joylash skripti
+- `README.txt` — shu qo'llanma
+- `deploy.ps1` — Surge'ga qayta joylash (eski usul)
 - `google-apps-script/Code.gs` — ixtiyoriy Google Sheets + Gmail skripti
 
 ## 3. Forma xabarlari Gmail'ga kelishi
@@ -32,40 +36,52 @@ email ilovangizni ochib beradi (xabar tayyor holda). Avtomatik Gmail'ga kelishi 
 3. Gmail'ingizga kelgan xatdagi **Access Key** ni nusxalang.
 4. `config.js` faylida `web3formsAccessKey: ""` qatoriga kalitni yozing:
    web3formsAccessKey: "SIZNING_ACCESS_KEY",
-5. Saytni yangilang (4-bo'limdagi deploy yoki GitHub Pages).
+5. O'zgarishni GitHub'ga push qiling (5-bo'lim). 1-2 daqiqada sayt yangilanadi.
 
 Shundan keyin forma to'g'ridan-to'g'ri Gmail'ingizga xabar yuboradi.
 Gmail paroli yoki app password hech qachon kodga yozilmaydi.
 
-## 4. Surge'ga qayta joylash
-Shu papkada PowerShell ochib:
-  powershell -ExecutionPolicy Bypass -File deploy.ps1
-yoki:
-  npx --yes surge . asl-dev-portfolio.surge.sh
+## 4. Saytni o'zgartirish
+Asosiy ish papkasi: `C:\Users\Asliddin\Desktop\Asl.dev-Portfolio`
+- Matnlarni o'zgartirish: `index.html`
+- Rang/dizayn: `style.css`
+- Email/GitHub/Telegram: `config.js`
+- Forma mantiqi: `script.js`
 
-## 5. GitHub'ga yuklash (birinchi marta)
-1. https://github.com/new ga kiring.
-2. Repository name: `asl-dev-portfolio`, Public tanlang, "Add a README" belgilamang.
-3. "Create repository" bosing.
-4. Shu papkada PowerShell/terminal ochib, quyidagilarni ketma-ket bajaring:
+Faylni saqlab, brauzerda `index.html` ni yangilasangiz o'zgarish darhol ko'rinadi.
 
+## 5. GitHub'ga yangilanishlarni yuklash
+Repo allaqachon yaratilgan va sayt yuklangan. Har o'zgarishdan keyin shu papkada:
+
+  cd C:\Users\Asliddin\Desktop\Asl.dev-Portfolio
+  git add .
+  git commit -m "ozgartirish haqida qisqa izoh"
+  git push
+
+1-2 daqiqadan keyin GitHub Pages sayti avtomatik yangilanadi:
+https://asilbekabdusattorov2012.github.io/asl-dev-portfolio/
+
+Birinchi marta sozlash (agar boshqa kompyuterda kerak bo'lsa):
   git init -b main
   git add .
   git commit -m "Portfolio sayt"
   git remote add origin https://github.com/asilbekabdusattorov2012/asl-dev-portfolio.git
   git push -u origin main
 
-Birinchi push'da brauzer ochilib GitHub'ga kirishni so'raydi — ruxsat bering.
-(Keyingi o'zgarishlardan keyin faqat: git add . ; git commit -m "ozgartirish" ; git push)
+Git'ning asosiy buyruqlari:
+  git status                  — qaysi fayllar o'zgarganini ko'rsatadi
+  git add .                   — barcha o'zgarishlarni yuklashga tayyorlaydi
+  git commit -m "izoh"        — o'zgarishni saqlaydi (tarixga yozadi)
+  git push                    — GitHub'ga yuboradi
+  git log --oneline           — o'zgarishlar tarixini ko'rsatadi
 
-Agar kompyuterda allaqachon git repo tayyorlangan bo'lsa, faqat oxirgi 2 qatorni ishlatasiz:
-  git remote add origin https://github.com/asilbekabdusattorov2012/asl-dev-portfolio.git
-  git push -u origin main
+## 6. GitHub Pages
+Sayt GitHub Pages orqali bepul joylashgan:
+- Repo -> Settings -> Pages -> Source: Deploy from a branch -> main -> / (root)
+- Sayt manzili: https://asilbekabdusattorov2012.github.io/asl-dev-portfolio/
+- `main` branchga har push qilinganda sayt o'zi qayta build bo'ladi.
 
-## 6. GitHub Pages orqali bepul internetga chiqarish
-1. GitHub'dagi repo sahifasida Settings -> Pages ga kiring.
-2. Source: "Deploy from a branch".
-3. Branch: `main`, papka: `/ (root)` -> Save.
-4. 1-2 daqiqadan keyin sayt manzili:
-   https://asilbekabdusattorov2012.github.io/asl-dev-portfolio/
-   (repo nomi boshqacha bo'lsa, oxirgi qismi ham shunga mos bo'ladi)
+## 7. Xavfsizlik
+- Gmail parolingizni, Google hisob parolingizni yoki private key'ni kodga yozmang.
+- Web3Forms access key ommaviy (frontendda turadi) — bu normal, lekin Gmail paroli emas.
+- Formada yashirin honeypot maydoni bor — oddiy botlar xabarni yubora olmaydi.
