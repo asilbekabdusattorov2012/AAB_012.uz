@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070713" />
+  <meta name="description" content="Asilbek — developer portfolio. Projects, skills and contact." />
+  <title>Asl.dev — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Asl.dev bosh sahifa"><span class="brand-mark">A<span>.</span></span><span>Asl<span class="brand-dot">.dev</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav-link active">Bosh sahifa</a><a href="#about" class="nav-link">Men haqimda</a>
+      <a href="#skills" class="nav-link">Ko‘nikmalar</a><a href="#projects" class="nav-link">Loyihalar</a><a href="#contact" class="nav-link nav-contact">Bog‘lanish <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR NEW IDEAS</div>
+        <p class="hero-kicker">SALOM, MEN</p>
+        <h1>Asilbek<span class="gradient-text">.</span><br><span class="outline-text">Developer</span></h1>
+        <p class="hero-description">Raqamli g‘oyalarni zamonaviy, qulay va chiroyli tajribaga aylantiraman. Kod orqali yangi imkoniyatlar yarataman.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Loyihalarni ko‘rish <span>↗</span></a><a class="button secondary" href="#contact">Bog‘lanish</a></div>
+        <div class="hero-meta"><span><i></i> Uzbekistan</span><span>Frontend / Web Development</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="planet"><div class="planet-shine"></div><div class="planet-ring"></div></div>
+        <div class="code-card"><div class="code-top"><span></span><span></span><span></span><small>developer.js</small></div><pre><span class="code-purple">const</span> developer = {
+  name: <span class="code-green">"Asilbek"</span>,
+  role: <span class="code-green">"Developer"</span>,
+  passion: <span class="code-green">"Building ideas"</span>,
+  <span class="code-blue">creative</span>: <span class="code-orange">true</span>
+};</pre><div class="code-cursor"></div></div>
+        <div class="float-chip chip-top">✦ <span>Creative mind</span></div><div class="float-chip chip-bottom"><span class="chip-pulse"></span> Always learning</div>
+      </div>
+      <a class="scroll-hint" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal"><p class="section-index">01 / ABOUT</p><h2>Men haqimda<span class="gradient-text">.</span></h2><p class="section-subtitle">Kod yozish — shunchaki ish emas, bu g‘oyalarni hayotga olib kelish usuli.</p></div>
+      <div class="about-grid">
+        <div class="about-card glass reveal"><div class="card-symbol">⌘</div><h3>Salom, men Asilbek!</h3><p>Men web dasturlashga qiziqadigan yosh developer-man. Yangi texnologiyalarni o‘rganish, zamonaviy interfeyslar yaratish va muammolarga kreativ yechim topishni yoqtiraman.</p><p>Har bir loyiha — yangi tajriba va o‘sish uchun imkoniyat.</p><div class="about-profile">
+          <h4>Bilimlarim va hozirgi yo‘nalishim</h4>
+          <p>Ingliz tilini bilaman. Backend va frontend yo‘nalishlariga qiziqaman, HTML va CSS yordamida web sahifalar yarataman. Hozirda kiberxavfsizlik bo‘yicha bilimlarimni oshiryapman.</p>
+          <h4>Men bilaman</h4>
+          <div class="about-tags">
+            <span>English</span><span>Backend</span><span>Frontend</span><span>HTML</span><span>CSS</span><span class="learning-tag">Cybersecurity · Learning</span>
+          </div>
+        </div>
+        <div class="about-signature">Asilbek <span>✦</span></div></div>
+        <div class="about-facts reveal"><div class="fact-card glass"><span class="fact-icon">⌁</span><div><strong>Curious learner</strong><small>Doim yangi bilimlar izlayman</small></div></div><div class="fact-card glass"><span class="fact-icon">◈</span><div><strong>Creative builder</strong><small>G‘oyalarni loyihaga aylantiraman</small></div></div><div class="fact-card glass"><span class="fact-icon">◎</span><div><strong>Detail oriented</strong><small>Mayda detallarga ham e’tibor beraman</small></div></div><div class="mini-terminal"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><p><b>asl@portfolio</b>:~$ <span class="terminal-text">keep_learning()</span><span class="blink">▋</span></p></div></div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading reveal"><p class="section-index">02 / TOOLKIT</p><h2>Skills &amp; tools<span class="gradient-text">.</span></h2><p class="section-subtitle">O‘rganayotgan va loyihalarda foydalanadigan texnologiyalarim.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card glass reveal"><div class="skill-icon html-icon">5</div><div><h3>HTML5</h3><p>Web sahifa strukturasi</p></div><span class="skill-level">FOUNDATION</span></article>
+        <article class="skill-card glass reveal"><div class="skill-icon css-icon">✳</div><div><h3>CSS3</h3><p>Dizayn va animatsiyalar</p></div><span class="skill-level">FOUNDATION</span></article>
+        <article class="skill-card glass reveal"><div class="skill-icon js-icon">JS</div><div><h3>JavaScript</h3><p>Interaktiv web tajribalar</p></div><span class="skill-level">LEARNING</span></article>
+        <article class="skill-card glass reveal"><div class="skill-icon py-icon">Py</div><div><h3>Python</h3><p>Mantiq va dasturlash</p></div><span class="skill-level">LEARNING</span></article>
+        <article class="skill-card glass reveal"><div class="skill-icon git-icon">⌘</div><div><h3>Git &amp; GitHub</h3><p>Kod bilan ishlash</p></div><span class="skill-level">EXPLORING</span></article>
+        <article class="skill-card glass reveal"><div class="skill-icon web-icon">◉</div><div><h3>Responsive UI</h3><p>Har qanday ekran uchun</p></div><span class="skill-level">PRACTICE</span></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal"><p class="section-index">03 / SELECTED WORK</p><h2>Featured projects<span class="gradient-text">.</span></h2><p class="section-subtitle">Bu yerda loyihalaringni joylashtirib borishing mumkin.</p></div>
+      <div class="projects-grid">
+        <article class="project-card glass reveal"><div class="project-preview preview-one"><div class="preview-window"><div class="preview-bar"><i></i><i></i><i></i></div><div class="preview-content"><span class="preview-logo">S<span>H</span></span><div class="preview-line wide"></div><div class="preview-line"></div><div class="preview-button"></div><div class="preview-food"><b>🍔</b><b>🍕</b><b>🥤</b></div></div></div><span class="preview-label">01 / WEB APP</span></div><div class="project-info"><div><h3>Snack Haven</h3><p>Taomlar uchun zamonaviy web loyiha konsepti.</p></div><span class="project-arrow">↗</span></div><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+        <article class="project-card glass reveal"><div class="project-preview preview-two"><div class="vocab-window"><span class="vocab-label">VOCABULARY MASTER</span><strong>Learn a word.<br><em>Own a world.</em></strong><div class="vocab-pills"><i></i><i></i><i></i></div><div class="vocab-progress"><b></b></div></div><span class="preview-label">02 / LEARNING</span></div><div class="project-info"><div><h3>Vocabulary Master</h3><p>Ingliz tili so‘zlarini o‘rganish platformasi.</p></div><span class="project-arrow">↗</span></div><div class="tag-row"><span>Next.js</span><span>TypeScript</span><span>Database</span></div></article>
+        <article class="project-card glass reveal"><div class="project-preview preview-three"><div class="bot-orbit"><div class="bot-core">✦</div><i></i><i></i><i></i></div><div class="bot-caption">MAFIA ARENA <small>COMMUNITY BOT</small></div><span class="preview-label">03 / BOT</span></div><div class="project-info"><div><h3>Mafia Arena</h3><p>Telegram bot uchun o‘yin loyihasi g‘oyasi.</p></div><span class="project-arrow">↗</span></div><div class="tag-row"><span>Python</span><span>Aiogram</span><span>SQLite</span></div></article>
+      </div>
+      <p class="projects-note"><span>✦</span> Loyihalar ro‘yxatini keyinchalik o‘zingning haqiqiy ishlaring bilan yangilashing mumkin.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading reveal"><p class="section-index">04 / BOG‘LANISH</p><h2>G‘oyangiz bormi?<br><span class="gradient-text">Menga yozing.</span></h2><p class="section-subtitle">Savol, taklif yoki hamkorlik bo‘yicha xabaringizni qoldiring.</p></div>
+      <div class="contact-layout">
+        <div class="contact-panel glass reveal"><div class="contact-glow"></div><p class="section-index">LET'S CONNECT</p><h2>Yaxshi g‘oyalar<br><span class="gradient-text">suhbatdan boshlanadi.</span></h2><p class="contact-copy">Sizning xabaringiz men uchun muhim. Quyidagi forma orqali yozishingiz yoki ijtimoiy sahifalarimga o‘tishingiz mumkin.</p><div class="contact-links"><a id="telegramLink" href="https://t.me/aslbekxx" target="_blank" rel="noreferrer">Telegram <span>↗</span></a><a id="githubLink" href="https://github.com/asilbekabdusattorov2012" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a id="emailLink" href="mailto:asilcikbro12@gmail.com">Email <span>↗</span></a></div><p class="contact-small">Xabaringiz to‘g‘ridan-to‘g‘ri Gmail manzilimga yuboriladi.</p></div>
+        <form class="contact-form glass reveal" id="contactForm">
+          <div class="form-heading"><span class="form-icon">✉</span><div><h3>Xabar yuborish</h3><p>Barcha maydonlarni to‘ldiring.</p></div></div>
+          <label for="senderName">Ismingiz</label><input id="senderName" name="name" type="text" placeholder="Ismingizni kiriting" required maxlength="70">
+          <label for="senderEmail">Email manzilingiz</label><input id="senderEmail" name="email" type="email" placeholder="name@example.com" required maxlength="120">
+          <label for="senderTopic">Mavzu</label><select id="senderTopic" name="topic"><option value="Savol">Savol</option><option value="Taklif">Taklif</option><option value="Hamkorlik">Hamkorlik</option><option value="Boshqa">Boshqa</option></select>
+          <label for="senderMessage">Xabaringiz</label><textarea id="senderMessage" name="message" rows="5" placeholder="Xabaringizni shu yerga yozing..." required maxlength="2000"></textarea>
+          <label class="hp-field" for="companyWebsite" aria-hidden="true">Veb-sayt</label><input class="hp-field" id="companyWebsite" name="_honey" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="button primary send-button" type="submit"><span class="send-label">Xabarni yuborish</span> <span>↗</span></button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite">Xabaringiz to‘g‘ridan-to‘g‘ri mening Gmail manzilimga yuboriladi.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">A<span>.</span></span><span>Asl<span class="brand-dot">.dev</span></span></a><p>Designed &amp; built with <span>♥</span> by Asilbek</p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
