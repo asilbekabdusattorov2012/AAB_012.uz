@@ -7,7 +7,7 @@
  *
  * O'RNATISH (bir marta, ~2 daqiqa):
  *   1. https://sheets.new havolasini ochib, yangi Google Sheets jadval yarating.
- *      (Nomi: "Asl.dev — Xabarlar")
+ *      (Nomi: "AAB_012.uz — Xabarlar")
  *   2. Jadval ichida: Extensions (Kengaytmalar) -> Apps Script.
  *   3. Ushbu Code.gs faylidagi BARCHA kodni nusxalab, ochilgan muharrirga qo'ying.
  *   4. OWNER_EMAIL ni tekshiring (asilcikbro12@gmail.com bo'lishi kerak).
@@ -24,10 +24,10 @@
 
 var OWNER_EMAIL = "asilcikbro12@gmail.com";
 var SHEET_NAME = "Messages";
-var SPREADSHEET_TITLE = "Asl.dev — Xabarlar (Database)";
+var SPREADSHEET_TITLE = "AAB_012.uz — Xabarlar (Database)";
 
 function doGet() {
-  return jsonResponse({ success: true, message: "Asl.dev form server ishlayapti." });
+  return jsonResponse({ success: true, message: "AAB_012.uz form server ishlayapti." });
 }
 
 function doPost(e) {
@@ -54,9 +54,9 @@ function doPost(e) {
       MailApp.sendEmail({
         to: OWNER_EMAIL,
         replyTo: email,
-        subject: "[Asl.dev] " + topic + " — " + name,
+        subject: "[AAB_012.uz] " + topic + " — " + name,
         htmlBody:
-          "<h2>Asl.dev saytidan yangi xabar</h2>" +
+          "<h2>AAB_012.uz saytidan yangi xabar</h2>" +
           "<p><b>Ism:</b> " + escapeHtml(name) + "</p>" +
           "<p><b>Email:</b> " + escapeHtml(email) + "</p>" +
           "<p><b>Mavzu:</b> " + escapeHtml(topic) + "</p>" +

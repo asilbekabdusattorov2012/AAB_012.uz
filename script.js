@@ -115,7 +115,7 @@ if (contactForm) {
   };
   const openMailApp = (data) => {
     const destination = portfolioConfig.ownerEmail || "";
-    const subject = encodeURIComponent(`[Asl.dev] ${data.topic} — ${data.from_name}`);
+    const subject = encodeURIComponent(`[AAB_012.uz] ${data.topic} — ${data.from_name}`);
     const body = encodeURIComponent(`Ism: ${data.from_name}\nEmail: ${data.reply_to}\nMavzu: ${data.topic}\n\nXabar:\n${data.message}`);
     window.location.href = `mailto:${destination}?subject=${subject}&body=${body}`;
   };
@@ -159,8 +159,8 @@ if (contactForm) {
       },
       body: JSON.stringify({
         access_key: portfolioConfig.web3formsAccessKey,
-        subject: `[Asl.dev] ${data.topic} — ${data.from_name}`,
-        from_name: "Asl.dev Portfolio",
+        subject: `[AAB_012.uz] ${data.topic} — ${data.from_name}`,
+        from_name: "AAB_012.uz Portfolio",
         name: data.from_name,
         email: data.reply_to,
         replyto: data.reply_to,
@@ -188,7 +188,7 @@ if (contactForm) {
         email: data.reply_to,
         topic: data.topic,
         message: data.message,
-        _subject: `[Asl.dev] ${data.topic} — ${data.from_name}`,
+        _subject: `[AAB_012.uz] ${data.topic} — ${data.from_name}`,
         _replyto: data.reply_to,
         _template: "table",
         _captcha: "false"
@@ -218,7 +218,7 @@ if (contactForm) {
         email: data.reply_to,
         topic: data.topic,
         message: data.message,
-        _subject: `[Asl.dev] ${data.topic} — ${data.from_name}`,
+        _subject: `[AAB_012.uz] ${data.topic} — ${data.from_name}`,
         _replyto: data.reply_to
       })
     });

@@ -1,5 +1,5 @@
 /*
-  ASL.DEV SOZLAMALARI
+  AAB_012.uz SOZLAMALARI
   Shaxsiy havolalar va forma sozlamalari shu faylda turadi.
   Gmail parolingizni yoki boshqa maxfiy kalitlarni bu faylga HECH QACHON yozmang.
 */

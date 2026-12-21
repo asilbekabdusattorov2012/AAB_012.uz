@@ -28,7 +28,7 @@
 @media(max-width:600px){.contact-form{padding:20px}.contact-layout .contact-panel{padding:28px 22px}.contact-layout .contact-panel h2{font-size:30px}}
 
 
-/* Uiverse-inspired component polish — Asl.dev custom implementation */
+/* Uiverse-inspired component polish — AAB_012.uz custom implementation */
 :root{--ui-glow:rgba(167,139,250,.35)}
 .button,.contact-links a,.nav-contact{position:relative;isolation:isolate;overflow:hidden}
 .button::before,.contact-links a::before,.nav-contact::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;background:linear-gradient(110deg,transparent,rgba(255,255,255,.16),transparent);transform:translateX(-110%);transition:transform .55s ease,opacity .25s ease}
